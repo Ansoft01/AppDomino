@@ -1,0 +1,8 @@
+"node_modules/" 
+"android/" 
+".env" 
+"*.log" 
+"*.apk" 
+"*.aab" 
+"*.dex" 
+".transforms/" 
